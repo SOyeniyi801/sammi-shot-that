@@ -4,357 +4,260 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>Sammi Shot That | Atlanta Photographer & Content Creator</title>
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <title>Gallery | Sammi Shot That · Atlanta Concert + Event Photographer</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
 
     <meta
       name="description"
-      content="Atlanta-based photographer and content creator capturing events, festivals, concerts, culture, and the moments in between."
+      content="Photos and motion from Sammi Shot That: headliners on stage, Atlanta festivals, culture, conferences and the Cam Kirk Night School finals."
     />
-
-    <!-- Google Fonts -->
+    <meta property="og:site_name" content="Sammi Shot That" />
+    <meta property="og:image" content="https://www.sammishotthat.com/assets/sammi-shot-that-share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Sammi Shot That — Atlanta event + concert photographer" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Chango&family=Manrope:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
 
-    <link rel="stylesheet" href="css/styles.css" />
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6NYV9R7Z5Z"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <link rel="stylesheet" href="styles/styles.css" />
+    <link rel="stylesheet" href="styles/pages.css" />
 
-  gtag('config', 'G-6NYV9R7Z5Z');
-</script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-6NYV9R7Z5Z"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-6NYV9R7Z5Z');
+    </script>
   </head>
 
   <body>
-    <header class="site-header">
+    <!-- ==========================================
+         HEADER — shared by every inner page
+    =========================================== -->
 
-      <a href="index.html" class="logo">
-        Sammi Shot That
-      </a>
-  
+    <header class="site-top">
+      <a href="index.html" class="site-logo">Sammi Shot <span>That</span></a>
       <nav class="main-nav" aria-label="Main navigation">
-        <a href="index.html" class="nav-link active">Home</a>
-        <a href="gallery.html" class="nav-link">Gallery</a>
-        <a href="motion.html" class="nav-link">Motion</a>
-        <a href="recent-work.html"class="nav-link">Recent Work</a>
-        <a href="services.html" class="nav-link">Services</a>
-        <a href="caught.html" class="nav-link">Caught</a>
-        <a href="book.html" class="nav-link">Book</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html" aria-current="page">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="book.html" class="nav-book">Book</a>
       </nav>
-  
-      <button
-      type="button"
-        class="menu-toggle"
-        aria-label="Open navigation"
-        aria-expanded="false"
-      >
-        Menu
-      </button>
-  
     </header>
 
     <main>
-      <section class="gallery-intro">
-        <h1>Gallery</h1>
+      <!-- ==========================================
+           INTRO
+      =========================================== -->
 
+      <section class="page-intro">
+        <h1>The <em>gallery</em></h1>
         <p>
-          Event, festival and concert photography capturing people, culture and
-          everything happening in between.
+          Event, festival and concert photography, plus the motion I catch along the way.
+          People, culture and everything happening in between.
         </p>
       </section>
 
-      <section class="gallery" aria-label="Photography portfolio">
-        <button type="button" class="gallery-item" data-index="0">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-event-photographer-01.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="eager"
-          />
+      <!-- ==========================================
+           GALLERY — photos + motion, each at its real
+           shape (no cropping). Order here = order on the page.
+      =========================================== -->
+
+      <section class="masonry" aria-label="Photos and motion">
+        <button type="button" class="shot" data-type="image" data-src="assets/home/sammi-shot-that-busta-rhymes.jpg">
+          <img src="assets/home/sammi-shot-that-busta-rhymes.jpg" alt="Busta Rhymes performing on stage at Beltline Fest" loading="eager" />
         </button>
 
-        <button type="button" class="gallery-item" data-index="1">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-festival-photographer-02.jpg"
-            alt="Festival photography by Sammi Shot That"
-            loading="eager"
-          />
+        <button type="button" class="shot" data-type="image" data-src="assets/home/sammi-shot-that-puma-campaign.jpg">
+          <img src="assets/home/sammi-shot-that-puma-campaign.jpg" alt="Puma campaign shot from the Cam Kirk Night School finals" loading="eager" />
         </button>
 
-        <button type="button" class="gallery-item" data-index="2">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-event-photography-03.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-live-event-photography-05.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-live-event-photography-05.jpg" alt="Ayetian performing at Rum Island Fest" loading="eager" />
         </button>
 
-        <button type="button" class="gallery-item" data-index="3">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-portrait-photographer-04.jpg"
-            alt="Concert photography by Sammi Shot That"
-            loading="lazy"
-          />
+        <button type="button" class="shot shot-video" data-type="video" data-src="assets/motion/sammi-shot-that-lakoufet-atlanta-festival-recap-video.mp4">
+          <video src="assets/motion/sammi-shot-that-lakoufet-atlanta-festival-recap-video.mp4" poster="assets/motion/sammi-shot-that-lakoufet-atlanta-festival-recap-cover.jpg" muted loop playsinline preload="none" aria-label="Motion clip by Sammi Shot That"></video>
+          <span class="shot-badge" aria-hidden="true">▶ Motion</span>
         </button>
 
-        <button type="button" class="gallery-item" data-index="4">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-live-event-photography-05.jpg"
-            alt="Festival photography by Sammi Shot That"
-            loading="lazy"
-          />
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-festival-photographer-02.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-festival-photographer-02.jpg" alt="Festival photography by Sammi Shot That" loading="eager" />
         </button>
 
-        <button type="button" class="gallery-item" data-index="5">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-festival-photography-06.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-08.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-08.jpg" alt="Cultural event photography by Sammi Shot That" loading="eager" />
         </button>
 
-        <button type="button" class="gallery-item" data-index="6">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-event-content-photographer-07.jpg"
-            alt="Portrait photography by Sammi Shot That"
-            loading="lazy"
-          />
+        <button type="button" class="shot shot-video" data-type="video" data-src="assets/motion/sammi-shit-that-corporate-interviews-content.mp4">
+          <video src="assets/motion/sammi-shit-that-corporate-interviews-content.mp4" poster="assets/motion/sammi-shit-that-corporate-interviews-content-cover.png" muted loop playsinline preload="none" aria-label="Motion clip by Sammi Shot That"></video>
+          <span class="shot-badge" aria-hidden="true">▶ Motion</span>
         </button>
 
-        <button type="button" class="gallery-item" data-index="7">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-08.jpg"
-            alt="Concert photography by Sammi Shot That"
-            loading="lazy"
-          />
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-event-photography-03.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-event-photography-03.jpg" alt="D4L - Fabo performing at Renderhaus" loading="eager" />
         </button>
 
-        <button type="button" class="gallery-item" data-index="8">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-event-portrait-photography-09.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-portrait-photographer-04.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-portrait-photographer-04.jpg" alt="Portrait photography by Sammi Shot That" loading="lazy" />
         </button>
-        <button type="button" class="gallery-item" data-index="9">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-10.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
+
+        <button type="button" class="shot" data-type="image" data-src="assets/home/sammi-shot-that-atlanta-event-photographer-01.jpg">
+          <img src="assets/home/sammi-shot-that-atlanta-event-photographer-01.jpg" alt="Lloyd performing on stage at Renderfest" loading="lazy" />
         </button>
-        <button type="button" class="gallery-item" data-index="10">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-11.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-festival-photography-06.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-festival-photography-06.jpg" alt="Festival photography by Sammi Shot That" loading="lazy" />
         </button>
-        <button type="button" class="gallery-item" data-index="11">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-12.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
+
+        <!-- VIDEO: swap in your clip + poster -->
+        <button type="button" class="shot shot-video" data-type="video" data-src="assets/motion/sammi-shot-that-rum-island-festival-atlanta-recap-video.mp4">
+          <video src="assets/motion/sammi-shot-that-rum-island-festival-atlanta-recap-video.mp4" poster="assets/motion/sammi-shot-that-rum-island-festival-atlanta-recap-cover.jpg" muted loop playsinline preload="none" aria-label="Motion clip by Sammi Shot That"></video>
+          <span class="shot-badge" aria-hidden="true">▶ Motion</span>
         </button>
-        <button type="button" class="gallery-item" data-index="12">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-13.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-carnival-photographer-20.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-carnival-photographer-20.jpg" alt="Carnival photography by Sammi Shot That" loading="lazy" />
         </button>
-        <button type="button" class="gallery-item" data-index="13">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-14.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-culturecon-event-photographer-22.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-culturecon-event-photographer-22.jpg" alt="CultureCon photography by Sammi Shot That" loading="lazy" />
         </button>
-        <button type="button" class="gallery-item" data-index="14">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-15.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-09.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-09.jpg" alt="CultureCon photography by Sammi Shot That" loading="lazy" />
         </button>
-        <button type="button" class="gallery-item" data-index="15">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-portrait-photographer-16.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-12.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-12.jpg" alt="Cultural event photography by Sammi Shot That" loading="lazy" />
         </button>
-        <button type="button" class="gallery-item" data-index="16">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-festival-photographer-17.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
+
+        <button type="button" class="shot" data-type="image" data-src="assets/home/sammi-shot-that-night-school-merch.jpg">
+          <img src="assets/home/sammi-shot-that-night-school-merch.jpg" alt="Prelim shot from Cam Kirk Night School" loading="lazy" />
         </button>
-        <button type="button" class="gallery-item" data-index="17">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-conference-photographer-18.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
+
+        <!-- VIDEO: swap in your clip + poster -->
+        <button type="button" class="shot shot-video" data-type="video" data-src="assets/motion/sammi-shit-that-tech-conference-interviews.mp4">
+          <video src="assets/motion/sammi-shit-that-tech-conference-interviews.mp4" poster="assets/motion/sammi-shit-that-tech-conference-interviews.png" muted loop playsinline preload="none" aria-label="Motion clip by Sammi Shot That"></video>
+          <span class="shot-badge" aria-hidden="true">▶ Motion</span>
         </button>
-        <button type="button" class="gallery-item" data-index="18">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-conference-photographer-19.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-conference-photographer-18.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-conference-photographer-18.jpg" alt="Conference photography by Sammi Shot That" loading="lazy" />
         </button>
-        <button type="button" class="gallery-item" data-index="19">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-carnival-photographer-20.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
-        </button>
-        <button type="button" class="gallery-item" data-index="20">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-atlanta-carnival-photographer-21.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
-        </button>
-        <button type="button" class="gallery-item" data-index="21">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-culturecon-event-photographer-22.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
-        </button>
-        <button type="button" class="gallery-item" data-index="22">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-culturecon-event-photographer-23.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
-        </button>
-        <button type="button" class="gallery-item" data-index="23">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-culturecon-event-photographer-24.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
-        </button>
-        <button type="button" class="gallery-item" data-index="24">
-          <img
-            src="assets/gallery/sammi-shot-that-gallery-culturecon-event-photographer-25.jpg"
-            alt="Event photography by Sammi Shot That"
-            loading="lazy"
-          />
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-culturecon-event-photographer-23.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-culturecon-event-photographer-23.jpg" alt="Portrait photography by Sammi Shot That" loading="lazy" />
         </button>
       </section>
+
+      
+
+      <!-- ==========================================
+           BENCH — photos not on the page right now.
+           To swap one in, move its <button> up into
+           the section above.
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-event-photographer-01.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-event-photographer-01.jpg" alt="Event photography by Sammi Shot That" loading="lazy" />
+        </button>
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-event-content-photographer-07.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-event-content-photographer-07.jpg" alt="Event photography by Sammi Shot That" loading="lazy" />
+        </button>
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-event-portrait-photography-09.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-event-portrait-photography-09.jpg" alt="Event portrait by Sammi Shot That" loading="lazy" />
+        </button>
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-10.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-10.jpg" alt="Cultural event photography by Sammi Shot That" loading="lazy" />
+        </button>
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-11.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-11.jpg" alt="Cultural event photography by Sammi Shot That" loading="lazy" />
+        </button>
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-13.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-13.jpg" alt="Cultural event photography by Sammi Shot That" loading="lazy" />
+        </button>
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-14.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-14.jpg" alt="Cultural event photography by Sammi Shot That" loading="lazy" />
+        </button>
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-15.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-15.jpg" alt="Cultural event photography by Sammi Shot That" loading="lazy" />
+        </button>
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-festival-photographer-17.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-festival-photographer-17.jpg" alt="Festival photography by Sammi Shot That" loading="lazy" />
+        </button>
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-conference-photographer-19.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-conference-photographer-19.jpg" alt="Conference photography by Sammi Shot That" loading="lazy" />
+        </button>
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-atlanta-carnival-photographer-21.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-atlanta-carnival-photographer-21.jpg" alt="Carnival photography by Sammi Shot That" loading="lazy" />
+        </button>
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-culturecon-event-photographer-23.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-culturecon-event-photographer-23.jpg" alt="CultureCon photography by Sammi Shot That" loading="lazy" />
+        </button>
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-culturecon-event-photographer-24.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-culturecon-event-photographer-24.jpg" alt="CultureCon photography by Sammi Shot That" loading="lazy" />
+        </button>
+
+        <button type="button" class="shot" data-type="image" data-src="assets/gallery/sammi-shot-that-gallery-culturecon-event-photographer-25.jpg">
+          <img src="assets/gallery/sammi-shot-that-gallery-culturecon-event-photographer-25.jpg" alt="CultureCon photography by Sammi Shot That" loading="lazy" />
+        </button>
+      =========================================== -->
     </main>
 
-    <!-- Custom image cursor -->
-    <div class="image-cursor" aria-hidden="true">Enlarge</div>
-
-    <!-- Lightbox -->
-    <div
-      class="lightbox"
-      role="dialog"
-      aria-modal="true"
-      aria-label="Photography viewer"
-      aria-hidden="true"
-    >
-      <button type="button" class="lightbox-close" aria-label="Close image">×</button>
-
-      <button type="button" class="lightbox-arrow lightbox-prev" aria-label="Previous image">
-        ←
-      </button>
-
-      <div class="lightbox-content">
-        <img src="" alt="" class="lightbox-image" />
-
-        <div class="lightbox-counter">
-          <span class="current-image">01</span>
-          /
-          <span class="total-images">09</span>
-        </div>
-      </div>
-
-      <button
-        type="button"
-        class="lightbox-arrow lightbox-next"
-        aria-label="Next image"
-      >
-        →
-      </button>
-    </div>
     <!-- ==========================================
-       FOOTER
-  =========================================== -->
+         VIEWER — opens photos and videos full screen
+    =========================================== -->
 
-  <footer class="site-footer">
-
-    <div class="footer-main">
-
-      <h2>
-        Have something<br>
-        worth capturing?
-      </h2>
-
-      <a href="book.html" class="footer-book">
-        Book Me
-        <span aria-hidden="true">↗</span>
-      </a>
-
+    <div class="viewer" role="dialog" aria-modal="true" aria-label="Media viewer" hidden>
+      <button type="button" class="viewer-close" aria-label="Close">×</button>
+      <button type="button" class="viewer-prev" aria-label="Previous">←</button>
+      <div class="viewer-stage"></div>
+      <button type="button" class="viewer-next" aria-label="Next">→</button>
+      <p class="viewer-count" aria-live="polite"></p>
     </div>
 
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
 
-    <div class="footer-bottom">
+    <footer>
+      <section class="cta-band">
+        <h2>Have something <em>worth capturing?</em></h2>
+        <a href="book.html" class="btn btn-blue">Book me</a>
+      </section>
 
-      <div>
-        <p class="footer-logo">
-          Sammi Shot That
-        </p>
-
-        <p>Atlanta, GA</p>
+      <div class="footer-bottom">
+        <p class="footer-logo">SAMMI SHOT <span>THAT</span> <small>· Atlanta, GA</small></p>
+        <div class="footer-links">
+          <a href="https://www.instagram.com/sammishotthat/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+          <a href="https://www.vibewithsammi.com/linktree" target="_blank" rel="noopener noreferrer">Linktree ↗</a>
+          <a href="https://floyecreative.co" target="_blank" rel="noopener noreferrer">Video editing → Floye Creative Co. ↗</a>
+        </div>
+        <p class="footer-copyright">© 2026 Sammi Shot That</p>
       </div>
+    </footer>
 
-
-      <div class="footer-links">
-
-        <!-- Replace with your actual links -->
-
-        <a
-          href="https://www.instagram.com/sammishotthat/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Instagram ↗
-        </a>
-
-        <a
-          href="https://www.vibewithsammi.com/linktree"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Linktree ↗
-        </a>
-
-      </div>
-
-
-      <p class="footer-copyright">
-        © 2026 Sammi Shot That
-      </p>
-
-    </div>
-
-  </footer>
-
+    <script src="js/gallery.js"></script>
     <script src="js/main.js"></script>
   </body>
 </html>

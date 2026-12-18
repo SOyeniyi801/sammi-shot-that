@@ -1,164 +1,218 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>About | Sammi Shot That</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <title>About | Sammi Shot That · Atlanta Photographer</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
 
-  <meta
-    name="description"
-    content="Meet Sammi, an Atlanta-based photographer and multimedia content creator capturing people, culture, events and everything happening in between."
-  >
+    <meta
+      name="description"
+      content="Meet Sammi, the Atlanta photographer behind Sammi Shot That. Concerts, festivals, conferences and portraits, plus the moments people don't know got caught."
+    />
+    <meta property="og:site_name" content="Sammi Shot That" />
+    <meta
+      property="og:image"
+      content="https://www.sammishotthat.com/assets/sammi-shot-that-share.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Sammi Shot That — Atlanta event + concert photographer"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Chango&family=Manrope:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  >
+    <link rel="stylesheet" href="styles/styles.css" />
+    <link rel="stylesheet" href="styles/pages.css" />
 
-  <link rel="stylesheet" href="css/styles.css">
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6NYV9R7Z5Z"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-6NYV9R7Z5Z"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-6NYV9R7Z5Z");
+    </script>
+  </head>
 
-  gtag('config', 'G-6NYV9R7Z5Z');
-</script>
-</head>
+  <body>
+    <!-- ==========================================
+         HEADER
+    =========================================== -->
 
-<body>
+    <header class="site-top">
+      <a href="index.html" class="site-logo">Sammi Shot <span>That</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="services.html">Services</a>
+        <a href="book.html" class="nav-book">Book</a>
+      </nav>
+    </header>
 
-    <header class="site-header">
+    <main>
+      <!-- ==========================================
+           INTRO — portrait + bio (your words)
+      =========================================== -->
 
-        <a href="index.html" class="logo">
-          Sammi Shot That
-        </a>
-    
-        <nav class="main-nav" aria-label="Main navigation">
-          <a href="index.html" class="nav-link active">Home</a>
-          <a href="gallery.html" class="nav-link">Gallery</a>
-          <a href="motion.html" class="nav-link">Motion</a>
-          <a href="recent-work.html" class="nav-link">Recent Work</a>
-          <a href="services.html" class="nav-link">Services</a>
-          <a href="caught.html" class="nav-link">Caught</a>
-          <a href="book.html" class="nav-link">Book</a>
-        </nav>
-    
-        <button
-        type="button"
-          class="menu-toggle"
-          aria-label="Open navigation"
-          aria-expanded="false"
-        >
-          Menu
-        </button>
-    
-      </header>
+      <section class="about-intro">
+        <figure class="about-portrait">
+          <img
+            src="assets/home/sammi-shot-that-about.jpg"
+            alt="Sammi on stage with her camera"
+          />
+          <figcaption>Atlanta, GA</figcaption>
+        </figure>
 
-
-  <main class="about-page">
-
-    <section class="about-hero">
-
-      <div class="about-heading">
-        <h1>About</h1>
-
-        <p class="about-kicker">
-          Photographer + Multimedia Content Creator
-        </p>
-      </div>
-
-
-      <div class="about-composition">
-
-        <!-- Large editorial statement -->
-        <div class="about-statement">
-          <p>I like to catch</p>
-
-          <p class="statement-emphasis">
-            people being people.
+        <div class="about-text">
+          <p class="about-kicker"><em>About</em></p>
+          <h1>Hi, I'm <em>Sammi.</em></h1>
+          <p>
+            I'm an Atlanta-based photographer and content creator drawn to the
+            people, culture and little moments that make an experience feel
+            alive.
           </p>
-        </div>
-
-
-        <!-- Image area -->
-        <div class="about-image-wrap">
-
-          <span class="sammi-type" aria-hidden="true">
-            Sammi
-          </span>
-
-          <div class="about-photo">
-            <img
-              src="images/sammi-about.jpg"
-              alt="Sammi with her camera"
-            >
+          <p>
+            My work lives somewhere between observation and storytelling:
+            festivals and live events, portraits, behind-the-scenes moments and
+            short-form content.
+          </p>
+          <div class="about-ctas">
+            <a href="book.html" class="btn btn-blue">Book me</a>
+            <a href="gallery.html" class="btn btn-outline">See my work</a>
           </div>
-
-          <span class="photo-note">
-            ATLANTA, GA
-          </span>
-
         </div>
+      </section>
 
+      <!-- ==========================================
+           QUICK FACTS
+      =========================================== -->
 
-        <!-- Bio -->
-        <div class="about-copy">
-
-          <p>
-            I'm Sammi, an Atlanta-based photographer and multimedia
-            content creator drawn to the people, culture and little
-            moments that make an experience feel alive.
-          </p>
-
-          <p>
-            My work lives somewhere between observation and
-            storytelling — from festivals and live events to
-            portraits, behind-the-scenes moments and short-form
-            content.
-          </p>
-
+      <section class="about-facts" aria-label="Quick facts">
+        <div>
+          <p class="fact-label"><em>What I shoot</em></p>
+          <p>Concerts, festivals, conferences and portraits</p>
         </div>
+        <div>
+          <p class="fact-label"><em>What I catch on video</em></p>
+          <p>Behind-the-scenes and recap clips</p>
+        </div>
+        <div>
+          <p class="fact-label"><em>Where I'm at</em></p>
+          <p>Based in Atlanta. Originally from Brooklyn.</p>
+        </div>
+      </section>
 
+      <!-- ==========================================
+           HIGHLIGHTS
+      =========================================== -->
+
+      <section class="about-highlights">
+        <h2>A few <em>highlights</em></h2>
+
+        <ul class="highlight-list">
+          <li>
+            <strong>Cam Kirk Night School Final Exams</strong>
+            <span>Finalist in the first one ever</span>
+          </li>
+          <li>
+            <strong>Bossip</strong>
+            <span>My Rum Island Festival photos ran in their feature</span>
+            <a
+              href="https://bossip.com/4605905/pretty-vee-hosts-rum-island-festival/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Read ↗</a
+            >
+          </li>
+          <li>
+            <strong>Headliners on stage</strong>
+            <span>Busta Rhymes, Lloyd, D4L, Ayetian</span>
+            <a href="gallery.html">See them →</a>
+          </li>
+          <li>
+            <strong>LAKŌUFET media team</strong>
+            <span>Shot their FIFA events on media passes</span>
+            <a href="events.html#lakoufet">Gallery →</a>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ==========================================
+           PHOTO STRIP — swap any of these for favorites
+      =========================================== -->
+
+      <section class="about-strip" aria-label="A few shots">
+        <img
+          src="assets/gallery/sammi-shot-that-gallery-atlanta-cultural-event-photography-08.jpg"
+          alt="Cultural event photography by Sammi Shot That"
+          loading="lazy"
+        />
+        <img
+          src="assets/gallery/sammi-shot-that-gallery-atlanta-live-event-photography-05.jpg"
+          alt="Ayetian performing at Rum Island Fest"
+          loading="lazy"
+        />
+        <img
+          src="assets/gallery/sammi-shot-that-gallery-atlanta-festival-photographer-02.jpg"
+          alt="Festival photography by Sammi Shot That"
+          loading="lazy"
+        />
+      </section>
+    </main>
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+
+    <footer>
+      <section class="cta-band">
+        <h2>Have something <em>worth capturing?</em></h2>
+        <a href="book.html" class="btn btn-blue">Book me</a>
+      </section>
+
+      <div class="footer-bottom">
+        <p class="footer-logo">
+          SAMMI SHOT <span>THAT</span> <small>· Atlanta, GA</small>
+        </p>
+        <div class="footer-links">
+          <a
+            href="https://www.instagram.com/sammishotthat/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram ↗</a
+          >
+          <a
+            href="https://www.vibewithsammi.com/linktree"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Linktree ↗</a
+          >
+          <a
+            href="https://floyecreative.co"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Video editing → Floye Creative Co. ↗</a
+          >
+        </div>
+        <p class="footer-copyright">© 2026 Sammi Shot That</p>
       </div>
-
-    </section>
-
-
-    <!-- Capabilities / editorial footer -->
-
-    <section class="about-details">
-
-      <div class="detail-block">
-        <span class="detail-number">01</span>
-        <p class="detail-label">Photography</p>
-        <p>Events / Festivals / Portraits</p>
-      </div>
-
-      <div class="detail-block">
-        <span class="detail-number">02</span>
-        <p class="detail-label">Content</p>
-        <p>BTS / Recaps / Short Form</p>
-      </div>
-
-      <div class="detail-block">
-        <span class="detail-number">03</span>
-        <p class="detail-label">Based</p>
-        <p>Atlanta, Georgia</p>
-      </div>
-
-    </section>
-
-  </main>
-
-
-  <script src="js/main.js"></script>
-
-</body>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
 </html>

@@ -1,3 +1,45 @@
 {
-    "cleanUrls": true
-  }
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/caught",
+      "destination": "/events",
+      "permanent": true
+    },
+    {
+      "source": "/caught.html",
+      "destination": "/events",
+      "permanent": true
+    },
+    {
+      "source": "/motion",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/motion.html",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/recent-work",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/recent-work.html",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/events/unplugged-ayiti",
+      "destination": "/events/lakoufet",
+      "permanent": true
+    },
+    {
+      "source": "/events/beats-on-the-belt",
+      "destination": "/events/beats-on-the-block",
+      "permanent": true
+    }
+  ]
+}
