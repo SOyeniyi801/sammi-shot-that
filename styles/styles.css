@@ -821,7 +821,7 @@ h1 em, h2 em, .hero-credit em, figcaption em, .event-label em, .press-meta em {
 /* ==========================================================
    MOBILE MENU (iPad + phones)
    Paste at the very bottom of styles/styles.css.
-   Needs js/nav.js on the page. Without the script, the
+   Needs js/main.js on the page. Without the script, the
    regular links still show, so nothing breaks.
 ========================================================== */
 
@@ -859,8 +859,25 @@ h1 em, h2 em, .hero-credit em, figcaption em, .event-label em, .press-meta em {
     overflow-y: auto;
   }
 
+  .nav-panel-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .nav-panel-logo {
+    color: var(--cream);
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+
+  .nav-panel-logo span { color: var(--blue); }
+
   .nav-close {
-    align-self: flex-end;
     padding: 9px 16px;
     background: var(--blue);
     border: 0;

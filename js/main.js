@@ -1,10 +1,14 @@
 /* ==========================================================
-   SAMMI SHOT THAT — Homepage scripts
-   Testimonial slideshow: one quote at a time, arrows + dots,
-   arrow keys when focused.
+   SAMMI SHOT THAT — Site scripts
+   1. Testimonial slideshow (homepage)
+   2. Mobile menu (every page)
 ========================================================== */
 
 document.documentElement.classList.add("js");
+
+/* 1. TESTIMONIAL SLIDESHOW ---------------------------------
+   One quote at a time, arrows + dots, arrow keys when focused.
+   Does nothing on pages without testimonials. */
 
 (function () {
   const section = document.querySelector(".testimonials");
@@ -47,13 +51,12 @@ document.documentElement.classList.add("js");
   show(0);
 })();
 
-/* ==========================================================
-   SAMMI SHOT THAT — Mobile menu
+/* 2. MOBILE MENU -------------------------------------------
    On iPad and phones the nav links fold into a "Menu" button
-   that opens a full-screen menu. Desktop is untouched.
-   Works on every page: it reads the existing .main-nav, so the
-   links only ever live in your HTML.
-========================================================== */
+   that opens a full-screen menu, with a Home link + logo.
+   Desktop is untouched. It reads the existing .main-nav, so
+   the links only ever live in your HTML. */
+
 
 (function () {
   var nav = document.querySelector(".main-nav");
@@ -76,17 +79,40 @@ document.documentElement.classList.add("js");
   panel.id = "nav-panel";
   panel.hidden = true;
 
+  // Home link: reuses the logo's link so the path is right on every page
+  // (index.html in the root, ../index.html inside events/)
+  var logo = document.querySelector(".site-logo, .masthead");
+  var homeHref = logo ? logo.getAttribute("href") : "/";
+
+  var top = document.createElement("div");
+  top.className = "nav-panel-top";
+
+  var home = document.createElement("a");
+  home.className = "nav-panel-logo";
+  home.href = homeHref;
+  home.innerHTML = "Sammi Shot <span>That</span>";
+
   var close = document.createElement("button");
   close.type = "button";
   close.className = "nav-close";
   close.textContent = "Close";
+
+  top.appendChild(home);
+  top.appendChild(close);
 
   var links = nav.cloneNode(true);
   links.className = "nav-panel-links";
   links.removeAttribute("aria-label");
   links.setAttribute("aria-label", "Main navigation");
 
-  panel.appendChild(close);
+  // "Home" as the first link in the list too
+  var homeLink = document.createElement("a");
+  homeLink.href = homeHref;
+  homeLink.textContent = "Home";
+  if (!document.querySelector(".site-logo")) homeLink.setAttribute("aria-current", "page");
+  links.insertBefore(homeLink, links.firstChild);
+
+  panel.appendChild(top);
   panel.appendChild(links);
   document.body.appendChild(panel);
 
