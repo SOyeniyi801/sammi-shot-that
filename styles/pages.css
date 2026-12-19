@@ -158,7 +158,28 @@
   font-size: 12px;
   font-weight: 700;
 }
-
+/* Gallery video tiles: fixed shape so the columns don't jump
+   around while videos load (that jumping is what leaves a stray
+   block over the footer on iPhone). 9/16 = vertical reels.
+   Paste at the bottom of styles/pages.css. */
+   .shot-video video {
+    aspect-ratio: 9 / 16;
+    object-fit: cover;
+    background: #23262F;
+  }
+  
+  /* Horizontal videos (like the interview clips): add is-wide to
+     that tile's button, e.g. class="shot shot-video is-wide" */
+  .shot-video.is-wide video { aspect-ratio: 16 / 9; }
+  
+  /* No zoom-on-hover on touch screens (it adds extra layers that
+     iPhones struggle with inside the masonry columns) */
+  @media (hover: none) {
+    .shot img,
+    .shot video { transition: none; }
+    .shot:hover img,
+    .shot:hover video { transform: none; }
+  }
 
 /* 06. GALLERY — VIEWER ------------------------------------ */
 

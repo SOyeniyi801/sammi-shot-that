@@ -12,27 +12,53 @@
   let current = 0;
   let lastFocus = null;
 
-  /* ---------- Video previews ---------- */
+  /* ---------- Video previews ----------
+     Phones run out of memory fast with a lot of videos on one page,
+     and iOS reloads the page when that happens. So:
+     - a video only loads when it's on screen
+     - when it scrolls away, it's emptied out to free memory
+     - at most 2 play at the same time */
 
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const previews = shots
     .filter((s) => s.dataset.type === "video")
     .map((s) => s.querySelector("video"));
 
+  // Park each video's file in data-src so nothing downloads up front
+  previews.forEach((v) => {
+    const src = v.getAttribute("src");
+    if (src) {
+      v.dataset.src = src;
+      v.removeAttribute("src");
+      v.load();
+    }
+  });
+
+  const MAX_PLAYING = 2;
+  const playing = new Set();
+
+  function start(v) {
+    if (playing.size >= MAX_PLAYING) return;
+    if (!v.getAttribute("src")) v.src = v.dataset.src;
+    v.play().then(() => playing.add(v)).catch(() => {});
+  }
+
+  function stop(v) {
+    v.pause();
+    playing.delete(v);
+    v.removeAttribute("src"); // frees the memory; the poster shows again
+    v.load();
+  }
+
   if (!reduceMotion && "IntersectionObserver" in window) {
     const watcher = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          const video = entry.target;
-          if (entry.isIntersecting) {
-            video.preload = "auto";
-            video.play().catch(() => {});
-          } else {
-            video.pause();
-          }
+          if (entry.isIntersecting) start(entry.target);
+          else if (entry.target.getAttribute("src")) stop(entry.target);
         });
       },
-      { threshold: 0.4 }
+      { threshold: 0.6 }
     );
     previews.forEach((v) => watcher.observe(v));
   }
